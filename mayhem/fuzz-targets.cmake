@@ -1,0 +1,11 @@
+# Each harness is linked twice: with the fuzzing engine, and with the standalone run-once driver.
+foreach(h IN LISTS LAUNCHER_FUZZ_HARNESSES)
+    set(src "${CMAKE_SOURCE_DIR}/mayhem/harnesses/${h}.cpp")
+    add_executable(${h} ${src})
+    target_include_directories(${h} PRIVATE "${CMAKE_SOURCE_DIR}/mayhem/harnesses")
+    target_link_libraries(${h} PRIVATE Launcher_logic "${LAUNCHER_LSAN_OFF_OBJ}")
+    target_link_options(${h} PRIVATE ${LAUNCHER_FUZZ_ENGINE})
+    add_executable(${h}-standalone ${src})
+    target_include_directories(${h}-standalone PRIVATE "${CMAKE_SOURCE_DIR}/mayhem/harnesses")
+    target_link_libraries(${h}-standalone PRIVATE Launcher_logic "${LAUNCHER_STANDALONE_MAIN_OBJ}" "${LAUNCHER_LSAN_OFF_OBJ}")
+endforeach()

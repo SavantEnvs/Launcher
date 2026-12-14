@@ -1,0 +1,73 @@
+{
+    "files": {
+        "COPYRIGHT": {
+            "downloads": {
+                "lzma": {
+                    "sha1": "dd860e040807f7e53ae89da5f28dd73d57ac605d",
+                    "size": 1431,
+                    "url": "https://launcher.mojang.com/v1/objects/dd860e040807f7e53ae89da5f28dd73d57ac605d/COPYRIGHT"
+                },
+                "raw": {
+                    "sha1": "c725183c757011e7ba96c83c1e86ee7e8b516a2b",
+                    "size": 3244,
+                    "url": "https://launcher.mojang.com/v1/objects/c725183c757011e7ba96c83c1e86ee7e8b516a2b/COPYRIGHT"
+                }
+            },
+            "executable": false,
+            "type": "file"
+        },
+        "LICENSE": {
+            "downloads": {
+                "raw": {
+                    "sha1": "3e86865deec0814c958bcf7fb87f790bccc0e8bd",
+                    "size": 40,
+                    "url": "https://launcher.mojang.com/v1/objects/3e86865deec0814c958bcf7fb87f790bccc0e8bd/LICENSE"
+                }
+            },
+            "executable": false,
+            "type": "file"
+        },
+        "README": {
+            "downloads": {
+                "raw": {
+                    "sha1": "f90331df1e5badeadc501d8dd70714c62a920204",
+                    "size": 46,
+                    "url": "https://launcher.mojang.com/v1/objects/f90331df1e5badeadc501d8dd70714c62a920204/README"
+                }
+            },
+            "executable": false,
+            "type": "file"
+        },
+        "THIRDPARTYLICENSEREADME-JAVAFX.txt": {
+            "downloads": {
+                "lzma": {
+                    "sha1": "4fee85109d7ff04b982d0576dabd15397f599125",
+                    "size": 15455,
+                    "url":
+                        "https://launcher.mojang.com/v1/objects/4fee85109d7ff04b982d0576dabd15397f599125/THIRDPARTYLICENSEREADME-JAVAFX.txt"
+                },
+                "raw": {
+                    "sha1": "56ff42f87607b997b52ae0ef8bf315e36932e870",
+                    "size": 112724,
+                    "url":
+                        "https://launcher.mojang.com/v1/objects/56ff42f87607b997b52ae0ef8bf315e36932e870/THIRDPARTYLICENSEREADME-JAVAFX.txt"
+                }
+            },
+            "executable": false,
+            "type": "file"
+        },
+        "THIRDPARTYLICENSEREADME.txt": {
+            "downloads": {
+                "lzma": {
+                    "sha1": "419c1414ba46ae9dbfd38cf4e0601fff61644429",
+                    "size": 32266,
+                    "url": "https://launcher.mojang.com/v1/objects/419c1414ba46ae9dbfd38cf4e0601fff61644429/THIRDPARTYLICENSEREADME.txt"
+                },
+                "raw": {
+                    "sha1": "b83c3f32261de3e48ccd20614a11e066b1ec9027",
+                    "size": 153824,
+                    "url": "https://launcher.mojang.com/v1/objects/b83c3f32261de3e48ccd20614a11e066b1ec9027/THIRDPARTYLICENSEREADME.txt"
+                }
+            },
+            "executable": false,
+            "type": "f

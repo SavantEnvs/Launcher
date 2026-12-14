@@ -1,0 +1,52 @@
+{
+ "id": 1,
+ "name": "FTB",
+ "synopsis": "s",
+ "description": "d",
+ "type": "modpack",
+ "featured": true,
+ "installs": 5,
+ "plays": 6,
+ "updated": 1,
+ "refreshed": 2,
+ "art": [
+  {
+   "id": 1,
+   "url": "https://x/a.png",
+   "type": "square",
+   "width": 64,
+   "height": 64,
+   "compressed": false,
+   "size": 10,
+   "updated": 1
+  }
+ ],
+ "authors": [
+  {
+   "id": 1,
+   "name": "a",
+   "type": "team",
+   "website": "w",
+   "updated": 1
+  }
+ ],
+ "versions": [
+  {
+   "id": 1,
+   "name": "1.0",
+   "type": "Release",
+   "updated": 1,
+   "specs": {
+    "id": 1,
+    "minimum": 2048,
+    "recommended": 4096
+   }
+  }
+ ],
+ "tags": [
+  {
+   "id": 1,
+   "name": "tech"
+  }
+ ]
+}

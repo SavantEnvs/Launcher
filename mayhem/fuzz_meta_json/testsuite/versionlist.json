@@ -1,0 +1,1 @@
+{"formatVersion":1,"uid":"net.minecraft","name":"Minecraft","versions":[{"version":"1.20.1","type":"release","releaseTime":"2023-06-12T13:25:51+00:00","sha256":"aa","recommended":true,"requires":[{"uid":"org.lwjgl3","suggests":"3.3.1"}],"conflicts":[{"uid":"x","equals":"1"}]}]}

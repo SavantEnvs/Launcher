@@ -1,0 +1,12 @@
+{
+ "minecraft": "1.7.10",
+ "forge": "10",
+ "mods": [
+  {
+   "name": "a",
+   "version": "1",
+   "md5": "00",
+   "url": "https://x/a.zip"
+  }
+ ]
+}

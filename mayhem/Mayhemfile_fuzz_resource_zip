@@ -1,0 +1,9 @@
+project: savantenvs/Launcher
+target: fuzz_resource_zip
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_resource_zip/testsuite
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_resource_zip
+    libfuzzer: true
+    timeout: 10

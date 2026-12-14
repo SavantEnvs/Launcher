@@ -1,0 +1,1 @@
+@nilmod { id: "foo"; version: "1.0"; name: "Foo"; description: "d"; authors: "a"; }

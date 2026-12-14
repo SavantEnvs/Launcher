@@ -1,0 +1,91 @@
+{
+ "version": "1.0.0",
+ "minecraft": "1.12.2",
+ "noConfigs": false,
+ "mainClass": {
+  "mainClass": "net.minecraft.launchwrapper.Launch",
+  "depends": "x"
+ },
+ "extraArguments": {
+  "arguments": "--tweakClass x",
+  "depends": ""
+ },
+ "loader": {
+  "type": "forge",
+  "latest": false,
+  "recommended": true,
+  "choose": false,
+  "metadata": {
+   "version": "14.23.5.2847"
+  }
+ },
+ "libraries": [
+  {
+   "url": "https://x/y.jar",
+   "file": "y.jar",
+   "path": "a/b",
+   "server": "s",
+   "download": "direct",
+   "md5": "00",
+   "depends": "",
+   "depends_group": ""
+  }
+ ],
+ "mods": [
+  {
+   "name": "m",
+   "version": "1",
+   "url": "u",
+   "file": "m.jar",
+   "md5": "00",
+   "download": "server",
+   "type": "mods",
+   "extractTo": "",
+   "extractFolder": "",
+   "decompType": "",
+   "decompFile": "",
+   "description": "",
+   "optional": true,
+   "selected": true,
+   "recommended": true,
+   "hidden": false,
+   "library": false,
+   "group": "",
+   "depends": [
+    "a"
+   ],
+   "colour": "red",
+   "warning": "w",
+   "client": true,
+   "curse_id": "1",
+   "curse_file_id": "2"
+  }
+ ],
+ "configs": {
+  "filesize": 1,
+  "sha1": "00"
+ },
+ "colours": {
+  "red": "ff0000"
+ },
+ "warnings": {
+  "w": "careful"
+ },
+ "messages": {
+  "install": "hi",
+  "update": "up"
+ },
+ "keeps": {
+  "files": [
+   {
+    "base": "root",
+    "target": "options.txt"
+   }
+  ],
+  "folders": []
+ },
+ "deletes": {
+  "files": [],
+  "folders": []
+ }
+}

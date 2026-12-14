@@ -1,0 +1,51 @@
+{
+ "id": 1,
+ "parent": 2,
+ "name": "1.0",
+ "type": "Release",
+ "installs": 1,
+ "plays": 1,
+ "updated": 1,
+ "refreshed": 1,
+ "specs": {
+  "id": 1,
+  "minimum": 2048,
+  "recommended": 4096
+ },
+ "targets": [
+  {
+   "id": 1,
+   "name": "minecraft",
+   "type": "game",
+   "version": "1.20.1",
+   "updated": 1
+  },
+  {
+   "id": 2,
+   "name": "forge",
+   "type": "modloader",
+   "version": "47.1",
+   "updated": 1
+  }
+ ],
+ "files": [
+  {
+   "id": 1,
+   "type": "mod",
+   "path": "./mods/",
+   "name": "a.jar",
+   "version": "1",
+   "url": "https://x/a.jar",
+   "sha1": "00",
+   "size": 5,
+   "clientonly": false,
+   "serveronly": false,
+   "optional": false,
+   "updated": 1,
+   "curseforge": {
+    "project": 1,
+    "file": 2
+   }
+  }
+ ]
+}

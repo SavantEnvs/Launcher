@@ -1,0 +1,9 @@
+project: savantenvs/Launcher
+target: fuzz_modrinth_index
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_modrinth_index/testsuite
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_modrinth_index
+    libfuzzer: true
+    timeout: 10

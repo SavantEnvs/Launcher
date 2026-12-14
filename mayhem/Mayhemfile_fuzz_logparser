@@ -1,0 +1,9 @@
+project: savantenvs/Launcher
+target: fuzz_logparser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_logparser/testsuite
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_logparser
+    libfuzzer: true
+    timeout: 10
